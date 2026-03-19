@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OnboardFlow Lab</title>
+    <meta
+      name="description"
+      content="OnboardFlow Lab helps freelancers, agencies, and consultants turn a paid yes into a cleaner onboarding email, asset request list, and kickoff plan."
+    />
+    <meta name="theme-color" content="#f4f7ff" />
+    <meta property="og:title" content="OnboardFlow Lab" />
+    <meta
+      property="og:description"
+      content="Generate onboarding emails, kickoff agendas, and client prep requests without sounding bloated."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=Lora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">OF</span>
+        <span class="brand-copy">
+          <strong>OnboardFlow Lab</strong>
+          <small>Client Kickoff Tool</small>
+        </span>
+      </a>
+
+      <nav class="topnav">
+        <a href="#presets">Presets</a>
+        <a href="#builder">Builder</a>
+        <a href="#wallet">Crypto</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Small tool service 11</p>
+          <h1>Turn the paid yes into a kickoff that feels controlled from day one.</h1>
+          <p class="lead">
+            OnboardFlow Lab turns a new client, fresh deposit, or approved proposal into a cleaner
+            onboarding email, asset request list, kickoff agenda, and prep checklist for freelancers,
+            agencies, and consultants.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#builder">Open The Builder</a>
+            <button class="secondary-button" id="sampleButton" type="button">Load Sample Flow</button>
+          </div>
+
+          <ul class="metric-grid">
+            <li>
+              <strong>Welcome</strong>
+              <span>set the tone fast</span>
+            </li>
+            <li>
+              <strong>Collect</strong>
+              <span>ask for assets and access</span>
+            </li>
+            <li>
+              <strong>Start</strong>
+              <span>kick off with fewer surprises</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">What This Tool Does</p>
+          <h2>Most projects do not drift because the work is hard. They drift because the onboarding was vague, slow, or full of unspoken assumptions.</h2>
+          <div class="panel-grid">
+            <article>
+              <h3>Welcome</h3>
+              <p>Start with a message that feels organized instead of ceremonial and empty.</p>
+            </article>
+            <article>
+              <h3>Request</h3>
+              <p>Ask for the exact assets, access, and approvals the project actually needs.</p>
+            </article>
+            <article>
+              <h3>Sequence</h3>
+              <p>Turn kickoff into a defined set of next steps instead of a vague “we’ll get going.”</p>
+            </article>
+            <article>
+              <h3>Monetize</h3>
+              <p>Use the free tool to sell onboarding SOP kits, kickoff templates, and delivery-system cleanup.</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="preset-strip" id="presets">
+        <div class="section-head">
+          <p class="eyebrow">Onboarding Presets</p>
+          <h2>Start from the actual project shape instead of retyping the same kickoff message every week.</h2>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </section>
+
+      <section class="builder" id="builder">
+        <div class="builder-shell">
+          <form class="controls" id="onboardForm">
+            <div class="section-head compact">
+              <p class="eyebrow">Onboarding Builder</p>
+              <h2>Write the message that makes the client send useful inputs instead of partial fragments.</h2>
+            </div>
+
+            <label class="field">
+              <span>Onboarding preset</span>
+              <select id="preset"></select>
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Client type</span>
+                <select id="clientType">
+                  <option value="founder">Founder</option>
+                  <option value="marketing">Marketing team</option>
+                  <option value="agency">Agency partner</option>
+                  <option value="operator">Operator</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Project type</span>
+                <select id="projectType">
+                  <option value="brand">Brand or design project</option>
+                  <option value="web">Website or landing page</option>
+                  <option value="content">Content or messaging work</option>
+                  <option value="growth">Growth or marketing sprint</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Kickoff mode</span>
+                <select id="kickoffMode">
+                  <option value="async">Async kickoff</option>
+                  <option value="call">Live kickoff call</option>
+                  <option value="loom">Loom or voice note handoff</option>
+                  <option value="doc">Document-first onboarding</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Tone</span>
+                <select id="tone">
+                  <option value="calm">Calm and organized</option>
+                  <option value="warm">Warm and reassuring</option>
+                  <option value="firm">Firm and process-safe</option>
+                  <option value="direct">Direct and operational</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Process firmness</span>
+              <input id="firmness" type="range" min="1" max="5" value="3" />
+              <small><strong id="firmnessValue">Balanced</strong> structure in the onboarding language.</small>
+            </label>
+
+            <fieldset class="field checklist">
+              <legend>What to emphasize</legend>
+              <label><input type="checkbox" value="assets" /> assets and source files</label>
+              <label><input type="checkbox" value="access" /> access and logins</label>
+              <label><input type="checkbox" value="approvals" /> who approves decisions</label>
+              <label><input type="checkbox" value="timeline" /> timeline and milestones</label>
+              <label><input type="checkbox" value="comms" /> communication norms</label>
+            </fieldset>
+
+            <label class="field">
+              <span>Context note</span>
+              <textarea
+                id="context"
+                rows="4"
+                placeholder="Optional: add the asset gap, kickoff risk, or missing input you want the message to make explicit."
+              ></textarea>
+            </label>
+          </form>
+
+          <section class="output">
+            <div class="section-head compact">
+              <p class="eyebrow">Output</p>
+              <h2>One onboarding email, one short nudge, one asset request, one kickoff agenda.</h2>
+            </div>
+
+            <div class="message-grid">
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Onboarding Email</p>
+                    <h3 id="emailTitle">Welcome message</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="emailText" type="button">Copy</button>
+                </div>
+                <pre id="emailText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Short Nudge</p>
+                    <h3 id="nudgeTitle">Chat version</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="nudgeText" type="button">Copy</button>
+                </div>
+                <pre id="nudgeText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Asset Request</p>
+                    <h3 id="assetsTitle">What you need from them</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="assetsText" type="button">Copy</button>
+                </div>
+                <pre id="assetsText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Kickoff Agenda</p>
+                    <h3>How the first step runs</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="agendaText" type="button">Copy</button>
+                </div>
+                <pre id="agendaText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Delay Note</p>
+                    <h3>What to say if inputs stall</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="delayText" type="button">Copy</button>
+                </div>
+                <pre id="delayText"></pre>
+              </article>
+
+              <article class="message-card accent">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Crypto Checkout</p>
+                    <h3>Premium onboarding support</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="paymentText" type="button">Copy</button>
+                </div>
+                <pre id="paymentText"></pre>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="ideas">
+        <div class="section-head">
+          <p class="eyebrow">How To Sell Around It</p>
+          <h2>Use the free tool as the hook, then sell the operating system behind smoother delivery.</h2>
+        </div>
+        <div class="idea-grid">
+          <article>
+            <h3>Onboarding SOP Pack</h3>
+            <p>Build reusable welcome emails, access requests, kickoff docs, and asset checklists for your niche.</p>
+          </article>
+          <article>
+            <h3>Kickoff Rewrite Service</h3>
+            <p>Fix messy first-week communication and turn it into a calmer, more repeatable client experience.</p>
+          </article>
+          <article>
+            <h3>Delivery System Audit</h3>
+            <p>Review where projects stall after payment and tighten the inputs, approvals, and kickoff rhythm.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wallet-strip" id="wallet">
+        <div>
+          <p class="eyebrow">Wallet</p>
+          <h2>Accept global crypto settlement for onboarding kits, kickoff templates, or delivery-system cleanup.</h2>
+        </div>
+        <div class="wallet-box">
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+          <button id="copyWalletButton" type="button">Copy Wallet</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>OnboardFlow Lab is a lightweight onboarding surface for global service sellers.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
